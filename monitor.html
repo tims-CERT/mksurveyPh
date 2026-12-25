@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CBC 配對檢查</title><link rel="stylesheet" href="style.css">
+<style>main{max-width:940px;margin:30px auto}section{padding:24px;background:white;border-radius:18px}textarea{width:100%;margin:10px 0;font-size:16px}table{width:100%;border-collapse:collapse;font-size:15px}td,th{border-bottom:1px solid #dae6db;text-align:right;padding:6px}td:first-child,th:first-child{text-align:left}summary{font-weight:bold;padding:14px;background:#e6f4ee}button{margin:4px}tr.warn{background:#ffedd6}#result{overflow:auto}</style>
+<main><b>研究者工具　/　CBC</b><h2>配對分布檢查</h2>
+<section>此頁僅分析本機資料。尚未連接 Google 試算表。<br>
+<button onclick="simulate(1000)">模擬 1,000 份</button><button onclick="simulate(1200)">模擬 1,200 份</button>
+<details><summary>貼上試算表的 CBC_JSON 欄</summary><p>直接複製儲存格，每行一份，僅貼匿名編號和十組 [左卡,右卡,選中卡]。重複編號只計第一份有效紀錄。</p><textarea id="raw" rows="4"></textarea><button onclick="read()">檢查資料</button></details></section>
+<section id="result"></section></main>
+<script src="design.js"></script><script src="monitor.js"></script></html>
